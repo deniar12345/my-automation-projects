@@ -1,0 +1,7 @@
+credentials.json
+config.py
+push_*.sh
+*.log
+__pycache__/
+venv/
+.env
